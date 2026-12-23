@@ -1,0 +1,4 @@
+entry.png
+preview.png
+*.png.tmp
+__pycache__/
